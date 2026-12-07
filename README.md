@@ -1,28 +1,42 @@
-# Deep Learning in Cybersecurity
+<h1 align="center">Deep Learning in Cybersecurity</h1>
 
-| Course information | Details |
-| --- | --- |
-| Student | Arzhan Akhayev |
-| Group | CS-2427 |
-| University | Astana IT University (AITU) |
-| Academic year | 2026–2027 |
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&amp;logo=pytorch&amp;logoColor=white">
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&amp;logo=tensorflow&amp;logoColor=white">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat&amp;logo=jupyter&amp;logoColor=white">
+</p>
 
-This repository will collect laboratory assignments, practical tasks, and project work for the Deep Learning in Cybersecurity course. Assignment directories will contain the notebooks, scripts, and documentation needed to reproduce each exercise as work is added.
+## Overview
 
-## Repository structure
+This repository documents practical deep learning applications in cybersecurity. It brings together four assignments, supporting resources, and a final project. Assignment folders are the starting point for code, notebooks, and reproduction instructions as work is added.
+
+## Team Members
+
+- [Arzhan Akhayev](https://github.com/vee-afk)
+- [nurdillayevaaray](https://github.com/nurdillayevaaray)
+- [AlinaBelonossova](https://github.com/AlinaBelonossova)
+
+## Repository Structure
 
 | Path | Purpose |
 | --- | --- |
-| [`Labs/`](Labs/) | Laboratory work in `Lab_01/` through `Lab_05/` |
-| [`Lectures/`](Lectures/) | Lecture notes and supporting references |
-| [`Practical_Tasks/`](Practical_Tasks/) | Practical exercises and accompanying files |
-| [`Datasets/`](Datasets/) | Dataset documentation and instructions for obtaining approved data |
-| [`Models/`](Models/) | Model documentation and configuration |
+| [`Assignments/`](Assignments/) | Four assignment folders, each with its own code and documentation as work is added |
+| [`Datasets/`](Datasets/) | Dataset documentation and access instructions |
+| [`Models/`](Models/) | Model configurations and documentation |
 | [`Final_Project/`](Final_Project/) | Final project code, notebooks, and documentation |
-| [`requirements.txt`](requirements.txt) | Initial Python dependencies |
-| [`.gitignore`](.gitignore) | Rules for local environments, credentials, datasets, and model artifacts |
+| [`requirements.txt`](requirements.txt) | Python dependencies |
+| [`.gitignore`](.gitignore) | Ignore rules for local environments, credentials, sensitive datasets, and model checkpoints |
 
-## Installation and usage
+## Technologies
+
+- **Python** for scripts and experiments
+- **PyTorch and TensorFlow** for deep learning
+- **Jupyter** for interactive notebooks
+- **NumPy, pandas, and scikit-learn** for data processing and evaluation
+- **Matplotlib and seaborn** for visualization
+
+## Getting Started
 
 Use Git and Python 3.11. Clone the repository and create a virtual environment.
 
@@ -39,24 +53,13 @@ python -m pip install -r requirements.txt
 jupyter notebook
 ```
 
-As assignments are added, open the relevant notebook or follow the instructions in its directory. Keep raw and sensitive data local and record the source and access instructions for any dataset an assignment requires.
+Open the relevant assignment folder and follow its instructions when available. Keep raw and sensitive datasets local.
 
-## Technologies
+## Assignment Progress
 
-- Python for programming and Jupyter for interactive notebooks
-- NumPy and pandas for numerical computing and data preparation
-- Matplotlib and seaborn for visualization
-- scikit-learn for preprocessing, baseline models, and evaluation
-- TensorFlow, PyTorch, and torchvision for deep learning
-
-## Assignment progress
-
-| Coursework | Status |
+| Assignment | Status |
 | --- | --- |
-| [Lab 01](Labs/Lab_01/) | Awaiting upload |
-| [Lab 02](Labs/Lab_02/) | Awaiting upload |
-| [Lab 03](Labs/Lab_03/) | Awaiting upload |
-| [Lab 04](Labs/Lab_04/) | Awaiting upload |
-| [Lab 05](Labs/Lab_05/) | Awaiting upload |
-| [Practical tasks](Practical_Tasks/) | Awaiting upload |
-| [Final project](Final_Project/) | Awaiting upload |
+| [Assignment 01](Assignments/Assignment_01/) | Pending |
+| [Assignment 02](Assignments/Assignment_02/) | Pending |
+| [Assignment 03](Assignments/Assignment_03/) | Pending |
+| [Assignment 04](Assignments/Assignment_04/) | Pending |
