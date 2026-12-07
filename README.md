@@ -14,3 +14,7 @@ Assignments and projects for Deep Learning in Cybersecurity.
 - [Assignment 2](./Assignment_2/)
 - [Assignment 3](./Assignment_3/)
 - [Assignment 4](./Assignment_4/)
+
+## Final Project
+
+[Final Project](./Final_Project/)
