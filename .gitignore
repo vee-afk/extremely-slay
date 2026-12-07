@@ -221,3 +221,39 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local environments, caches, and credentials
+.venv/
+venv/
+env/
+.cache/
+.env.*
+!.env.example
+.envrc
+credentials.json
+secrets.json
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Model weights and checkpoints
+checkpoints/
+*.ckpt
+*.ckpt.*
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.keras
+*.onnx
+*.safetensors
+
+# Keep dataset documentation and the directory placeholder tracked
+/Datasets/**
+!/Datasets/.gitkeep
+!/Datasets/README.md
+data/raw/
+data/private/
+data/sensitive/
