@@ -1,4 +1,4 @@
-# Team Neurix
+# extremely slay
 
 **Course** — Deep Learning in Cybersecurity
 
