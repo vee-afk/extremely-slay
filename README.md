@@ -17,4 +17,8 @@ Assignments and projects for Deep Learning in Cybersecurity.
 
 ## Final Project
 
-[Final Project](./Final_Project/)
+Each team member has a separate folder for their contribution.
+
+- [Arzhan Akhayev](./Final_Project/Arzhan%20Akhayev/)
+- [nurdillayevaaray](./Final_Project/nurdillayevaaray/)
+- [AlinaBelonossova](./Final_Project/AlinaBelonossova/)
