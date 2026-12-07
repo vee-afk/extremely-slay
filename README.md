@@ -1,12 +1,12 @@
-# Deep Learning in Cybersecurity
+# Team Neurix
 
-Assignments and projects for Deep Learning in Cybersecurity.
+**Course** — Deep Learning in Cybersecurity
 
 ## Team Members
 
-- [Arzhan Akhayev](https://github.com/vee-afk)
-- [nurdillayevaaray](https://github.com/nurdillayevaaray)
-- [AlinaBelonossova](https://github.com/AlinaBelonossova)
+- Arzhan Akhayev — CS-2427 — [vee-afk](https://github.com/vee-afk)
+- [Full name to confirm] — [Academic group to confirm] — [nurdillayevaaray](https://github.com/nurdillayevaaray)
+- [Full name to confirm] — [Academic group to confirm] — [AlinaBelonossova](https://github.com/AlinaBelonossova)
 
 ## Assignments
 
