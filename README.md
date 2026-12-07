@@ -5,8 +5,8 @@
 ## Team Members
 
 - Arzhan Akhayev — CS-2427 — [vee-afk](https://github.com/vee-afk)
-- [Full name to confirm] — [Academic group to confirm] — [nurdillayevaaray](https://github.com/nurdillayevaaray)
-- [Full name to confirm] — [Academic group to confirm] — [AlinaBelonossova](https://github.com/AlinaBelonossova)
+- Aray Nurdillayeva — CS-2427 — [nurdillayevaaray](https://github.com/nurdillayevaaray)
+- Alina Belonossova — CS-2427 — [AlinaBelonossova](https://github.com/AlinaBelonossova)
 
 ## Assignments
 
