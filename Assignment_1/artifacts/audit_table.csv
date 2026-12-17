@@ -1,0 +1,11 @@
+Finding,Amount,Conclusion
+Exact duplicate rows,"331,200 rows (11.7%)",A random split would place copies on both sides. Remove before splitting.
+Conflicting duplicates (BENIGN and attack),"719 vectors, 7,144 rows",The true class cannot be known from the features. Needs a stated rule.
+Conflicting duplicates (any two labels),"719 vectors, 7,144 rows",Copies survive if duplicates are compared together with the label.
+NaN values,"1,358 rows in 1 column(s)",Impute with a statistic learned from train only.
+Infinity values,"2,867 rows in 2 column(s)",Not a usable value (see Flow Duration check in 1.4). Treat as missing.
+Negative values,"1,444,427 rows in 13 column(s)",Physically impossible. -1 in Init_Win_bytes_* looks like a 'no window' marker.
+Constant columns,8,"Carry no information. Remove, decided on train."
+Copies of another column,7 (+ constant ones),Redundant. Remove before deduplication.
+Broken label strings,3 labels,Encoding error in the web attack labels. Repair.
+Class imbalance,19.7% attacks,Accuracy is misleading. Stratify the split.
