@@ -1,0 +1,4 @@
+Check,Count,Note
+Exact duplicate rows (features + label),331200,11.70%
+Vectors with different original labels,719,"7,144 rows"
+Vectors labelled BENIGN and attack,719,"7,144 rows"
