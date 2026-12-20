@@ -1,0 +1,5 @@
+Step,Rows
+Before cleaning,2830743
+Removed: BENIGN/attack conflicts (all copies),83116
+Removed: repeated vectors,548467
+After deduplication,2199160

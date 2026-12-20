@@ -1,0 +1,4 @@
+,cleaned vectors,model inputs (after scaling)
+train & val,0,274
+train & test,0,260
+val & test,0,95

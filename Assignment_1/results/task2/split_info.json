@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "sample_frac": 1.0,
+  "drop_port": true,
+  "dropped_columns": [
+    "Avg Bwd Segment Size",
+    "Avg Fwd Segment Size",
+    "CWE Flag Count",
+    "Destination Port",
+    "Fwd Header Length.1",
+    "SYN Flag Count",
+    "Subflow Bwd Packets",
+    "Subflow Fwd Packets"
+  ],
+  "rows_after_dedup": 2199160,
+  "split_sizes": {
+    "train": 1539412,
+    "val": 329874,
+    "test": 329874
+  }
+}

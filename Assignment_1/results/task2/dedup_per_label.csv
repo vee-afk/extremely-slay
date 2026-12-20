@@ -1,0 +1,16 @@
+label,before,after,"removed, %"
+BENIGN,2273097,1862981,18.0
+Bot,1966,1401,28.7
+DDoS,128027,128013,0.0
+DoS GoldenEye,10293,10282,0.1
+DoS Hulk,231073,172690,25.3
+DoS Slowhttptest,5499,5228,4.9
+DoS slowloris,5796,5372,7.3
+FTP-Patator,7938,5933,25.3
+Heartbleed,11,11,0.0
+Infiltration,36,36,0.0
+PortScan,158930,1851,98.8
+SSH-Patator,5897,3219,45.4
+Web Attack - Brute Force,1507,1470,2.5
+Web Attack - Sql Injection,21,21,0.0
+Web Attack - XSS,652,652,0.0
