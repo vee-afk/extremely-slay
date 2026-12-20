@@ -10,4 +10,4 @@ This is one team assignment. The personal folders are only for organizing each m
 
 Please upload your notebooks, code, figures and results to your own folder. The final report combines all contributions.
 
-The data preparation notebook and its artifacts are in `Aray/`. Run it from that folder so that its relative `data/` and `artifacts/` paths work. The prepared NPZ splits are generated locally and are not tracked in Git; use the same splits for the classical models and MLP.
+The data preparation notebooks (`Task1_Data_Audit.ipynb`, `Task2_Cleaning_Splits.ipynb`) and their results are in `Aray/`. Run it from that folder so that its relative `data/` and `artifacts/` paths work. The prepared NPZ splits are generated locally and are not tracked in Git; use the same splits for the classical models and MLP.

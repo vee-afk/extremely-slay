@@ -12,7 +12,7 @@ Part of Aray Nurdillayeva ([nurdillayevaaray](https://github.com/nurdillayevaara
 | `ANSWERS_Task1_Task2.md` | Answers to the questions of Task 1 and Task 2 |
 | `results/task1/` | Audit results: audit table, label distribution per day (csv + figure), duplicates, NaN/Inf/negative per column, issues per day and per label |
 | `results/task2/` | Split results: dedup steps, rows per label before/after, split sizes and label counts, overlap check, `split_manifest.csv.gz`, fitted `preprocess.joblib`, `feature_names.csv`, `split_info.json` |
-| `artifacts/` | `train.npz`, `val.npz`, `test.npz` for Tasks 3–6 (**not in git**, created by Task 2) |
+| `artifacts/` | `train.npz`, `val.npz`, `test.npz` for Tasks 3–6 (**not in git**, created by Task 2). Alina and Arzhan load them from `../Aray/artifacts/` |
 
 ## Data path
 
@@ -20,20 +20,20 @@ The dataset is **not** in the repository. Download `MachineLearningCSV.zip` and 
 from the official CIC-IDS2017 page and put them here:
 
 ```
-Assignment_1/data/MachineLearningCSV.zip
-Assignment_1/data/MachineLearningCSV.md5
-Assignment_1/data/MachineLearningCSV/MachineLearningCVE/*.pcap_ISCX.csv   (unpacked, 8 files)
+Assignment_1/Aray/data/MachineLearningCSV.zip
+Assignment_1/Aray/data/MachineLearningCSV.md5
+Assignment_1/Aray/data/MachineLearningCSV/MachineLearningCVE/*.pcap_ISCX.csv   (unpacked, 8 files)
 ```
 
 Task 1 checks the MD5 of the zip automatically.
 
 ## Run order and commands
 
-Run from the `Assignment_1` folder, in this order (Task 2 creates the files used by Tasks 3–6):
+Run from the `Assignment_1/Aray` folder, in this order (Task 2 creates the files used by Tasks 3–6):
 
 ```
 pip install pandas numpy scikit-learn matplotlib joblib torch jupyter nbconvert
-cd Assignment_1
+cd Assignment_1/Aray
 jupyter nbconvert --to notebook --execute --inplace Task1_Data_Audit.ipynb
 jupyter nbconvert --to notebook --execute --inplace Task2_Cleaning_Splits.ipynb
 ```
