@@ -1,3 +1,0 @@
-# Abstract
-
-This project investigated intrusion detection using the CIC-IDS2017 dataset. We audited 2,830,743 network flows to identify duplicates, invalid values, redundant features and class imbalance. The cleaned data were divided into training, validation and test sets. Logistic regression and histogram gradient boosting were evaluated using average precision (AP), F1, precision, recall and false positive rate. Gradient boosting achieved a test AP of 0.999901 and an F1 score of 0.996546. In a deliberately leaky experiment, 58,381 test rows had copies in the training set. Recall increased in the naive pipeline, while AP decreased slightly. These findings show why duplicate checks and training-only preprocessing are important for reliable evaluation.
