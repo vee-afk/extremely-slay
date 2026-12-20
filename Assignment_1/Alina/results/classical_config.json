@@ -1,0 +1,18 @@
+{
+  "best_params": {
+    "histgb": 31,
+    "logistic": 10.0
+  },
+  "thresholds": {
+    "histgb": 0.787608308440195,
+    "logistic": 0.7822158336639404
+  },
+  "val_ap": {
+    "histgb": 0.9999223800599387,
+    "logistic": 0.9778334392177693
+  },
+  "fit_seconds": {
+    "histgb": 14.461263582998072,
+    "logistic": 16.733486166995135
+  }
+}
