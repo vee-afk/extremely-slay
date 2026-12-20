@@ -36,7 +36,3 @@ Do not learn (just fixed rules, same for every row):
 - Infinity to NaN, clipping negative values to 0, the `_missing` flag for Init_Win_bytes
 
 It matters because steps that learn see the numbers of data. If we fit them on all data, the median and mean also include test rows, so some information from test goes into training, that is leakage. Fixed rules dont look at other rows, so they are safe to do before the split. That's why I fit the pipeline on train and only use transform on val and test.
-
----
-
-*I used Claude (AI tool) to help organize notebooks and check the answers. This needs to be written in Appendix B of the report.*
