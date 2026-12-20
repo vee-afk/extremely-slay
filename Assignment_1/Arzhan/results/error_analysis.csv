@@ -1,0 +1,11 @@
+Row ID,Error,Actual label,Day,Attack score,Reference group,Largest feature differences
+69429,FP,BENIGN,Mon,0.997599,BENIGN,"FIN Flag Count (+5.50), Bwd IAT Min (+2.51), Bwd Packet Length Std (+2.11)"
+2038066,FP,BENIGN,Thu PM,0.952978,BENIGN,"Fwd Packet Length Mean (-2.56), Average Packet Size (-2.32), ACK Flag Count (+2.23)"
+1535045,FP,BENIGN,Wed,0.961187,BENIGN,"Idle Std (+4.29), Active Min (+3.50), Active Mean (+3.33)"
+2819802,FP,BENIGN,Fri PM DDoS,0.961187,BENIGN,"Idle Std (+4.29), Active Min (+3.50), Active Mean (+3.33)"
+2294845,FP,BENIGN,Fri AM,0.998554,BENIGN,"Init_Win_bytes_backward (+3.12), Fwd Packet Length Mean (-2.56), Average Packet Size (-2.32)"
+1094544,FN,DoS Hulk,Wed,0.286606,DoS Hulk,"Average Packet Size (-3.54), Packet Length Mean (-3.50), Max Packet Length (-3.41)"
+2577694,FN,PortScan,Fri PM PortScan,0.0,PortScan,"min_seg_size_forward (-13.90), Total Fwd Packets (+4.80), Bwd IAT Min (+4.25)"
+2279600,FN,Bot,Fri AM,0.773274,Bot,"Fwd Packet Length Mean (-2.71), Fwd Packet Length Max (-2.71), Subflow Fwd Bytes (-2.51)"
+1571444,FN,DoS GoldenEye,Wed,0.846693,DoS GoldenEye,"Average Packet Size (-3.43), Packet Length Mean (-3.40), Max Packet Length (-3.30)"
+1696093,FN,Web Attack - Brute Force,Thu AM,0.035989,Web Attack - Brute Force,"URG Flag Count (+3.67), Bwd Packets/s (+2.72), Flow Packets/s (+2.58)"

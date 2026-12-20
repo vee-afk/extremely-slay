@@ -1,0 +1,4 @@
+# Keep the three small, named checkpoints for this assignment only.
+!results/mlp_seed_42.pt
+!results/mlp_seed_123.pt
+!results/mlp_seed_2026.pt
