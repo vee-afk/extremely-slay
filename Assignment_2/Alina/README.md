@@ -1,26 +1,53 @@
-# DLC Assignment 2 — Part 2: HDFS logs
+# DLC Assignment 2 — Part 2: HDFS Logs
 
-This folder contains the executed log analysis notebook, trained GRU, count baseline, configuration and test results.
+## Overview
+We built and evaluated two models for detecting anomalies in HDFS log sequences: Logistic Regression and GRU.
 
-## Run
-Use Python 3.11. Create a virtual environment and install the pinned requirements.
+## Data Preparation
+- Sample size: 150,000 blocks
+- Normal blocks: 145,608
+- Anomalous blocks: 4,392
+- Training: 105,000
+- Validation: 22,500
+- Test: 22,500
+- Event types: 29
+- Random seed: 42
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-```
+## Models
 
-Download HDFS_v1.zip from https://zenodo.org/records/8196385 . Extract Event_traces.csv, anomaly_label.csv and HDFS.log_templates.csv into data/preprocessed/. Run `jupyter notebook`, open part2_logs.ipynb and run the cells in order. The notebook writes models/ and result CSV files in this directory. Training uses seed 42, with a stratified 150,000-block sample and a 70/15/15 split. The GRU checkpoint is a state_dict. Its vocabulary, maximum sequence length and threshold are in models/log_config.json.
+### Logistic Regression
+We trained a baseline using event counts and balanced class weights.
 
-## Handover
-Use predict_logs.py to score an events CSV with the saved GRU.
+### GRU
+We trained a GRU with 16-dimensional embeddings and 64 hidden units. We used packed sequences, weighted loss and early stopping.
 
-```bash
-python predict_logs.py sample_test_blocks.csv scored_logs.csv
-```
+The best validation AP was 0.9876 at epoch 8.
 
-The combined predict.py can import load_log_model and score_log_events from predict_logs.py. The default model directory is models/ alongside this file. The input events column contains IDs separated by spaces or commas.
+## Test Results
 
-## Data and disclosure
-Source: Loghub, https://github.com/logpai/loghub . Cite the Loghub paper in the combined report. The full datasets are excluded from this folder. AI assistance was used for code preparation and guidance with instructor permission. Include actual contributions and commit hashes in the combined report Appendix B.
+| Model | Test AP | Unseen AP | F1 | FPR |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 0.9508 | 0.8901 | 0.9791 | 0.0012 |
+| GRU | 0.9910 | 0.9683 | 0.9815 | 0.0001 |
+
+## Order Test
+After shuffling events, GRU AP decreased from 0.9910 to 0.0655. This showed that the model was sensitive to event order.
+
+## Block Analysis
+We examined two detected anomalies and one missed anomaly. The missed block scored 0.8645, below the GRU threshold of 0.9395.
+
+## Project Files
+- `part2_logs.ipynb` — executed notebook
+- `models/` — trained models and configuration
+- `screenshots/` — notebook images with captions
+- `predict_logs.py` — prediction script
+- `sample_test_blocks.csv` — 20 test blocks
+- `log_test_metrics.csv` — test results
+- `part2_report.md` — report section
+- `requirements.txt` — dependencies
+
+## Conclusion
+GRU achieved higher AP and a lower false positive rate than the baseline.
+
+## AI Disclosure
+AI helped with the distribution and explanation of tasks among the participants.
