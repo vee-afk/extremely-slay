@@ -1,0 +1,36 @@
+url,domain,intent,form,score,alert
+https://www.wikipedia.org,wikipedia.org,legitimate,https://www.host,0.0012045720359310508,0
+https://wikipedia.org,wikipedia.org,legitimate,no www,0.993962824344635,1
+http://www.wikipedia.org,wikipedia.org,legitimate,http,0.9999786615371704,1
+https://www.wikipedia.org/,wikipedia.org,legitimate,slash at end,0.9996858835220337,1
+https://www.wikipedia.org/login,wikipedia.org,legitimate,path /login,0.9976450800895691,1
+https://www.github.com,github.com,legitimate,https://www.host,0.0010153537150472403,0
+https://github.com,github.com,legitimate,no www,0.9998952150344849,1
+http://www.github.com,github.com,legitimate,http,0.9999803304672241,1
+https://www.github.com/,github.com,legitimate,slash at end,0.9999693632125854,1
+https://www.github.com/login,github.com,legitimate,path /login,0.9997479319572449,1
+https://www.city-library.example,city-library.example,legitimate,https://www.host,0.02148553356528282,0
+https://city-library.example,city-library.example,legitimate,no www,0.9999934434890747,1
+http://www.city-library.example,city-library.example,legitimate,http,0.9999916553497314,1
+https://www.city-library.example/,city-library.example,legitimate,slash at end,0.9998847246170044,1
+https://www.city-library.example/login,city-library.example,legitimate,path /login,0.9990272521972656,1
+https://www.green-garden.example,green-garden.example,legitimate,https://www.host,0.016926724463701248,0
+https://green-garden.example,green-garden.example,legitimate,no www,0.9999895095825195,1
+http://www.green-garden.example,green-garden.example,legitimate,http,0.9999924898147583,1
+https://www.green-garden.example/,green-garden.example,legitimate,slash at end,0.9998563528060913,1
+https://www.green-garden.example/login,green-garden.example,legitimate,path /login,0.9990342855453491,1
+https://www.account-login-verify.invalid,account-login-verify.invalid,phishing,https://www.host,0.047321029007434845,0
+https://account-login-verify.invalid,account-login-verify.invalid,phishing,no www,0.9999837875366211,1
+http://www.account-login-verify.invalid,account-login-verify.invalid,phishing,http,0.9999967813491821,1
+https://www.account-login-verify.invalid/,account-login-verify.invalid,phishing,slash at end,0.9999897480010986,1
+https://www.account-login-verify.invalid/login,account-login-verify.invalid,phishing,path /login,0.999921441078186,1
+https://www.secure-bank-signin.invalid,secure-bank-signin.invalid,phishing,https://www.host,0.04031815379858017,0
+https://secure-bank-signin.invalid,secure-bank-signin.invalid,phishing,no www,0.9999830722808838,1
+http://www.secure-bank-signin.invalid,secure-bank-signin.invalid,phishing,http,0.9999972581863403,1
+https://www.secure-bank-signin.invalid/,secure-bank-signin.invalid,phishing,slash at end,0.9999904632568359,1
+https://www.secure-bank-signin.invalid/login,secure-bank-signin.invalid,phishing,path /login,0.9999287128448486,1
+https://www.mybank.com.account-verify.invalid,mybank.com.account-verify.invalid,phishing,https://www.host,0.07648887485265732,0
+https://mybank.com.account-verify.invalid,mybank.com.account-verify.invalid,phishing,no www,0.9999971389770508,1
+http://www.mybank.com.account-verify.invalid,mybank.com.account-verify.invalid,phishing,http,0.9999963045120239,1
+https://www.mybank.com.account-verify.invalid/,mybank.com.account-verify.invalid,phishing,slash at end,0.9999880790710449,1
+https://www.mybank.com.account-verify.invalid/login,mybank.com.account-verify.invalid,phishing,path /login,0.9999053478240967,1

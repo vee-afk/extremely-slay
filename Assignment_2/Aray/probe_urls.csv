@@ -1,0 +1,36 @@
+url,domain,intent,form
+https://www.wikipedia.org,wikipedia.org,legitimate,https://www.host
+https://wikipedia.org,wikipedia.org,legitimate,no www
+http://www.wikipedia.org,wikipedia.org,legitimate,http
+https://www.wikipedia.org/,wikipedia.org,legitimate,slash at end
+https://www.wikipedia.org/login,wikipedia.org,legitimate,path /login
+https://www.github.com,github.com,legitimate,https://www.host
+https://github.com,github.com,legitimate,no www
+http://www.github.com,github.com,legitimate,http
+https://www.github.com/,github.com,legitimate,slash at end
+https://www.github.com/login,github.com,legitimate,path /login
+https://www.city-library.example,city-library.example,legitimate,https://www.host
+https://city-library.example,city-library.example,legitimate,no www
+http://www.city-library.example,city-library.example,legitimate,http
+https://www.city-library.example/,city-library.example,legitimate,slash at end
+https://www.city-library.example/login,city-library.example,legitimate,path /login
+https://www.green-garden.example,green-garden.example,legitimate,https://www.host
+https://green-garden.example,green-garden.example,legitimate,no www
+http://www.green-garden.example,green-garden.example,legitimate,http
+https://www.green-garden.example/,green-garden.example,legitimate,slash at end
+https://www.green-garden.example/login,green-garden.example,legitimate,path /login
+https://www.account-login-verify.invalid,account-login-verify.invalid,phishing,https://www.host
+https://account-login-verify.invalid,account-login-verify.invalid,phishing,no www
+http://www.account-login-verify.invalid,account-login-verify.invalid,phishing,http
+https://www.account-login-verify.invalid/,account-login-verify.invalid,phishing,slash at end
+https://www.account-login-verify.invalid/login,account-login-verify.invalid,phishing,path /login
+https://www.secure-bank-signin.invalid,secure-bank-signin.invalid,phishing,https://www.host
+https://secure-bank-signin.invalid,secure-bank-signin.invalid,phishing,no www
+http://www.secure-bank-signin.invalid,secure-bank-signin.invalid,phishing,http
+https://www.secure-bank-signin.invalid/,secure-bank-signin.invalid,phishing,slash at end
+https://www.secure-bank-signin.invalid/login,secure-bank-signin.invalid,phishing,path /login
+https://www.mybank.com.account-verify.invalid,mybank.com.account-verify.invalid,phishing,https://www.host
+https://mybank.com.account-verify.invalid,mybank.com.account-verify.invalid,phishing,no www
+http://www.mybank.com.account-verify.invalid,mybank.com.account-verify.invalid,phishing,http
+https://www.mybank.com.account-verify.invalid/,mybank.com.account-verify.invalid,phishing,slash at end
+https://www.mybank.com.account-verify.invalid/login,mybank.com.account-verify.invalid,phishing,path /login

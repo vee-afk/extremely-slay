@@ -1,0 +1,11 @@
+url,intent,technique,score,alert
+https://www.staff-login-verify.invalid,phishing,Shortcut form (https + www),0.021856797859072685,0
+https://www.mybank.com.account-check.invalid,phishing,Brand name in subdomain,0.06635767966508865,0
+https://www.rnybank-support.invalid,phishing,Look-alike characters (rn for m),0.033810216933488846,0
+https://www.university-password-reset.invalid,phishing,Urgent keywords in clean form,0.05181845650076866,0
+https://www.webmail.university.login-portal.invalid,phishing,Many subdomains,0.2359246015548706,0
+http://alina.invalid,legitimate,URL format,1.0,1
+https://arai-school-library.invalid,legitimate,Domain length,0.9998509883880615,1
+https://arman2026.invalid,legitimate,Numbers,0.9999899864196777,1
+https://arzhan.invalid/files/study/week/three,legitimate,Long path,1.0,1
+https://alina-blog.invalid,legitimate,Hyphen,0.9997949004173279,1
