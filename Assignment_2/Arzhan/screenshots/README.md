@@ -26,7 +26,8 @@ Original execution screenshots, named in the order of the tasks.
 - [1.3 10 error analysis](1.3_10_error_analysis.webp)
 - [1.4 01 redteam input](1.4_01_redteam_input.webp)
 - [1.4 02 redteam results](1.4_02_redteam_results.webp)
+- [1.4 03 redteam second attempt](1.4_03_redteam_v2.png), rendered from the executed cell of `part1_redteam_v2.ipynb`
 - [handover 01 save models](handover_01_save_models.webp)
 - [handover 02 manifest versions](handover_02_manifest_versions.webp)
 
-These images are unchanged originals. The notebook carries the full source of cells that are partially visible here.
+The `.webp` images are unchanged originals. The notebook carries the full source of cells that are partially visible here.
