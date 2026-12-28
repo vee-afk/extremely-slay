@@ -34,7 +34,13 @@ The CNN confusion matrix has 20,129 true negatives, 9 false positives, 46 false 
 
 ## 1.4 Red team
 
-In the first attempt (`part1_phishing.ipynb`) all 5 evasions failed, because they had a path and no `www.`, while all 5 legitimate URLs were flagged. In the second attempt (`part1_redteam_v2.ipynb`) we wrote the evasions in the form `https://www.host`.
+In the first attempt, none of the 5 phishing examples
+fooled the CNN. The model incorrectly flagged 5 of 6
+legitimate examples. Wikipedia was correctly classified.
+
+In the second attempt, all 5 phishing examples fooled
+the CNN, and all 5 legitimate examples were incorrectly
+flagged. Both attempts are shown in part1_phishing.ipynb.
 
 | URL | Technique | Score | Fooled |
 |---|---|---:|---|
