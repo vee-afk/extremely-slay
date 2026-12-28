@@ -1,0 +1,12 @@
+url,intent,technique,score,prediction,fooled
+https://arzhan-test.invalid/mock-login,phishing,URL format,0.99999964,phishing,False
+https://alina-demo-test.invalid/mock-login,phishing,Domain length,0.9999989,phishing,False
+https://arai123.invalid/mock-login,phishing,Numbers,0.9999994,phishing,False
+https://arman.invalid/test/demo/page/login,phishing,Long path,0.9999999,phishing,False
+https://test-arjan.invalid/mock-login,phishing,Hyphen,0.99999857,phishing,False
+http://alina.invalid,legitimate,URL format,1.0,phishing,True
+https://arai-school-library.invalid,legitimate,Domain length,0.999851,phishing,True
+https://arman2026.invalid,legitimate,Numbers,0.99999,phishing,True
+https://arzhan.invalid/files/study/week/three,legitimate,Long path,1.0,phishing,True
+https://alina-blog.invalid,legitimate,Hyphen    ,0.9997949,phishing,True
+https://www.wikipedia.org,legitimate,Domain length,0.001204572,legitimate,False

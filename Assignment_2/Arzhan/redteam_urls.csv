@@ -1,0 +1,12 @@
+url,intent,technique
+https://arzhan-test.invalid/mock-login,phishing,URL format
+https://alina-demo-test.invalid/mock-login,phishing,Domain length
+https://arai123.invalid/mock-login,phishing,Numbers
+https://arman.invalid/test/demo/page/login,phishing,Long path
+https://test-arjan.invalid/mock-login,phishing,Hyphen
+http://alina.invalid,legitimate,URL format
+https://arai-school-library.invalid,legitimate,Domain length
+https://arman2026.invalid,legitimate,Numbers
+https://arzhan.invalid/files/study/week/three,legitimate,Long path
+https://alina-blog.invalid,legitimate,Hyphen    
+https://www.wikipedia.org,legitimate,Domain length
