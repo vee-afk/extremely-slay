@@ -29,6 +29,6 @@ PR-AUC means average precision (AP). Thresholds were selected on validation, nev
 - `TEAM_HANDOFF.md`: model-ready data interface and instructions.
 - `results/`: data profiling, class counts, cleaning, split counts, overlap checks, metrics, plots and group test predictions.
 - `artifacts/`: reproducible split manifests; binary matrices, indices and fitted model artifacts are distributed in the private ZIP rather than publishing the raw datasets.
-- `screenshots/`: genuine Windows screenshots of the executed notebooks open in VS Code (included in the private ZIP).
+- `screenshots/`: 14 genuine Windows screenshots from the executed notebooks in VS Code, cropped to the relevant content. See the [evidence index](screenshots/README.md).
 
 HDFS system-anomaly labels are not verified cyberattack labels. Loghub datasets are available for academic work with attribution to https://github.com/logpai/loghub and the Loghub paper; see the source archive for license. UNSW-NB15 is used for academic research, with credit to N. Moustafa and J. Slay and the original dataset. Raw source files are not included.
