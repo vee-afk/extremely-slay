@@ -1,5 +1,11 @@
 # Alina and Aray - Midterm handoff
 
+## Start here
+
+From GitHub, clone the repository (or use Code > Download ZIP), then open `Midterm/Arzhan`. All matrices, labels, saved split indices, trained Logistic Regression models and group test predictions needed for the Midterm are present. Install dependencies with `pip install -r requirements.txt` and run `python verify_artifacts.py` to check the handoff.
+
+Alina can start the MLP and baseline error analysis using the files below without downloading the full raw datasets. Aray can use the report sections and result plots. Only the Endterm sequential model work needs the original source archives; their links are in the README.
+
 ## One split per dataset
 
 Use the group partitions for Step 3 and Step 6. The random partitions are only Step 5's controlled comparison. Use separate models for the two datasets, not a merged feature matrix. Report AP (average precision), F1, precision, recall and FPR. Select thresholds on validation only; record timing, model configuration and confusion matrix, and evaluate test once for final comparison. The model-specific test scores cannot be directly compared across datasets.
