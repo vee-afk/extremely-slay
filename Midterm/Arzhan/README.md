@@ -21,5 +21,3 @@ The official class label comes from `anomaly_label.csv`. The preprocessed outcom
 - `artifacts/hdfs`: split indices, shared count arrays, trained Logistic Regression pipeline and source manifest (private ZIP only for binaries).
 
 License notice for Loghub data: datasets are freely available for research or academic work provided users/distributors refer to https://github.com/logpai/loghub and cite the Loghub paper where applicable. Include the notice with copies of the data. See also the archive license at https://zenodo.org/records/8196385.
-
-AI-use statement: ChatGPT/Codex assisted with code, design and language; results were verified by execution on the actual HDFS data and assertions. Every team member should review and understand the code before submission.
