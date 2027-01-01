@@ -1,0 +1,14 @@
+Type,Category,Band,Errors
+FN,analysis,near,2
+FN,dos,far,2
+FN,dos,near,2
+FN,exploits,far,5
+FN,exploits,near,14
+FN,fuzzers,far,3
+FN,fuzzers,near,14
+FN,generic,far,2
+FN,generic,near,5
+FN,reconnaissance,far,2
+FN,shellcode,near,1
+FP,normal,far,353
+FP,normal,near,83
