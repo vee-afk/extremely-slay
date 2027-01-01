@@ -1,0 +1,7 @@
+step,rows_before,rows_after,rows_removed,columns_before,columns_after,columns_removed
+counts: remove exact duplicate source rows,575061,575061,0,32,32,0
+sequences: remove exact duplicate source rows,575061,575061,0,2,2,0
+labels: remove exact duplicate source rows,575061,575061,0,2,2,0
+Remove outcome Label and Type (target leakage),575061,575061,0,34,32,2
+"Remove missing target, event counts or sequences",575061,575061,0,32,32,0
+"Exclude BlockId, target and raw ordered sequence from count model",575061,575061,0,32,29,3

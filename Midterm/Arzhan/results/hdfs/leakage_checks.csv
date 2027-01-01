@@ -1,0 +1,7 @@
+split,pair,duplicate_block_ids,exact_sequence_rows,exact_sequence_unique,exact_count_vector_rows,exact_count_vector_unique,near_duplicate_rows_same_counts_different_order
+group,train vs validation,0,0,0,0,0,0
+group,train vs test,0,0,0,0,0,0
+group,validation vs test,0,0,0,0,0,0
+random,train vs validation,0,84330,3858,86220,249,1890
+random,train vs test,0,84298,3880,86222,261,1924
+random,validation vs test,0,82637,2611,86121,193,3484
