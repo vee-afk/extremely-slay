@@ -43,7 +43,7 @@ The grouped model's AP was higher by 0.021127. The random split reused nearly ev
 
 ## References
 
-1. N. Moustafa and J. Slay, "UNSW-NB15: a comprehensive data set for network intrusion detection systems," MilCIS, 2015. DOI: 10.1109/MilCIS.2015.734894.
+1. N. Moustafa and J. Slay, "UNSW-NB15: a comprehensive data set for network intrusion detection systems," MilCIS, 2015. DOI: 10.1109/MilCIS.2015.7348942.
 2. N. Moustafa and J. Slay, "The evaluation of Network Anomaly Detection Systems: Statistical analysis of the UNSW-NB15 data set and comparison with the KDD99 data set," Information Security Journal: A Global Perspective, 2016.
 3. UNSW-NB15 data, https://doi.org/10.26190/5d7ac5b1e8485.
 4. Download mirror, https://www.kaggle.com/datasets/mrwellsdavid/unsw-nb15.
