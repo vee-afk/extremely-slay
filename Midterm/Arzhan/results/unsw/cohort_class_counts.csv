@@ -1,0 +1,11 @@
+attack_category,count
+normal,327382
+generic,14921
+exploits,4656
+fuzzers,3429
+reconnaissance,1847
+dos,758
+shellcode,247
+analysis,122
+backdoor,57
+worms,25

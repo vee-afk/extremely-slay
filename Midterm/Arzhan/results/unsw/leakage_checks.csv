@@ -1,0 +1,7 @@
+split,pair,duplicate_record_ids,endpoint_pair_overlap_unique,endpoint_pair_overlap_rows,raw_exact_duplicate_rows,projected_exact_rows,projected_exact_unique,near_candidate_rows_without_exact_match
+group,train vs validation,0,0,0,0,8591,3329,29661
+group,train vs test,0,0,0,0,10173,3172,27738
+group,validation vs test,0,0,0,0,8122,1505,24360
+random,train vs validation,0,152,53017,0,9897,3638,29354
+random,train vs test,0,151,53016,0,9847,3595,29163
+random,validation vs test,0,151,53016,0,7553,1710,25877

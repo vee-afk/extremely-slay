@@ -1,0 +1,11 @@
+attack_category,sample_before_cleaning,after_cleaning,removed
+normal,349328,327382,21946
+generic,33955,14921,19034
+exploits,7029,4656,2373
+fuzzers,3892,3429,463
+dos,2605,758,1847
+reconnaissance,2154,1847,307
+analysis,409,122,287
+backdoor,355,57,298
+shellcode,247,247,0
+worms,26,25,1

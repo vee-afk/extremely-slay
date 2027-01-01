@@ -1,0 +1,11 @@
+step,rows_before,rows_after,rows_removed,columns_before,columns_after,columns_removed
+Remove confirmed identical first/last boundary records,2540047,2540044,3,49,49,0
+Select deterministic random cohort (not corruption removal),2540044,400000,2140044,49,49,0
+"Project: drop 14 source columns, add 2 audit columns (net -12)",400000,400000,0,49,37,12
+Remove invalid binary labels,400000,400000,0,37,37,0
+Remove missing endpoints or invalid flow start/end times,400000,400000,0,37,37,0
+Remove inconsistent binary and category labels,400000,400000,0,37,37,0
+Remove identical raw inputs with binary or category conflicts,400000,394486,5514,37,37,0
+Remove remaining exact repeated raw records,394486,353444,41042,37,37,0
+Retain missing numeric values for training-only median imputation,353444,353444,0,37,37,0
+Remove grouping and outcome metadata from model input,353444,353444,0,37,29,8

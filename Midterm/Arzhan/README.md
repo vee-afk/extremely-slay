@@ -1,23 +1,34 @@
-# Midterm — Arzhan Akhayev (Step 2 + Step 5)
+# Midterm - Arzhan Akhayev (CS-2427)
 
-## Status
+**Explainable Deep Learning for Cyber Threat Detection** - Step 2 (data and splits) and Step 5 (leakage audit).
 
-HDFS_v1 supplementary system-log experiment: executed and checked. UNSW-NB15 primary network-traffic experiment is pending data acquisition. This folder is not the complete team submission.
+Both independent dataset experiments have been executed and their outputs checked. UNSW-NB15 is the primary intrusion-detection experiment; HDFS_v1 is supplementary log-anomaly detection. This is Arzhan's contribution, not the complete team submission.
 
-## Reproduce HDFS
+## Reproduce
 
-Download `HDFS_v1.zip` from https://zenodo.org/records/8196385. Extract it. Set `HDFS_DATA_DIR` to the extracted `preprocessed` folder, or place those four CSVs in `data/hdfs/preprocessed` relative to the notebook. Use Python 3.10, pandas 2.3.3, numpy 2.2.6, scikit-learn 1.7.2, matplotlib, jupyter, nbconvert and joblib. Open `step2_step5_hdfs.ipynb`, restart the kernel and run all cells. The exact data fingerprints and split seed are recorded in `artifacts/hdfs/manifest.json`. The notebook creates the split indices and outputs; do not regenerate with a different seed or change the partition in Endterm.
+Use Python 3.10 and `pip install -r requirements.txt`. Open the notebooks from this directory.
 
-The official class label comes from `anomaly_label.csv`. The preprocessed outcome fields `Label` and `Type` are not input features. `BlockId` and the ordered trace are not features for the event-count baseline.
+- UNSW-NB15: obtain the original four raw flow CSVs and feature definition CSV from the [dataset](https://doi.org/10.26190/5d7ac5b1e8485) or [mirror](https://www.kaggle.com/datasets/mrwellsdavid/unsw-nb15). Set `UNSW_ARCHIVE` to the downloaded archive path, or put the archive at `data/unsw/archive.zip`. Run `step2_step5_unsw.ipynb`. The notebook profiles the entire raw source and models a fixed 400,000-row cohort before cleaning (353,444 retained).
+- HDFS_v1: download `HDFS_v1.zip` from [Loghub](https://zenodo.org/records/8196385), extract it and set `HDFS_DATA_DIR` to the extracted preprocessed folder, or use `data/hdfs/preprocessed`. Run `step2_step5_hdfs.ipynb`. All 575,061 labelled blocks are used.
 
-## Alina: downstream model contract
+Source fingerprints, software versions, seeds, feature contract and split hashes are in `artifacts/*/manifest.json`. Do not change the group partitions for later team work. Each notebook also has a standalone HTML export with the stored executed outputs.
 
-`artifacts/hdfs/group_arrays.npz` (included in the private ZIP) contains the main unscaled count arrays: `X_train`, `y_train`, `X_validation`, `y_validation`, `X_test`, `y_test`, and `feature_names`. Use these exact arrays, fit preprocessing on `X_train` only, select the MLP threshold on validation only, then compare test metrics with the group row of `results/hdfs/leakage_comparison.csv`. Class 1 is an anomalous block. PR-AUC is average precision. The random split is an audit, not the main baseline. The grouped split deliberately disallows identical count vectors and identical event sequences crossing partitions. For GRU at Endterm, use the same sorted block IDs and the saved indices, then fit the sequence vocabulary only on train. The saved `split_indices.npz` indices refer to the notebook's cleaned, lexicographically sorted `BlockId` order.
+## Results (Logistic Regression leakage audit)
 
-## Files
+| Dataset | Group AP | Random AP | Group F1 | Random F1 |
+|---|---:|---:|---:|---:|
+| UNSW-NB15 | 0.976697 | 0.955570 | 0.934103 | 0.910757 |
+| HDFS_v1 | 0.986154 | 0.991426 | 0.986595 | 0.987853 |
 
-- Executed notebook and standalone HTML with visible outputs.
-- `results/hdfs`: cleaning audit, split class counts, overlap checks, metrics and the genuine generated charts.
-- `artifacts/hdfs`: split indices, shared count arrays, trained Logistic Regression pipeline and source manifest (private ZIP only for binaries).
+PR-AUC means average precision (AP). Thresholds were selected on validation, never on test. Neither dataset's difference is a causal estimate of leakage because the test examples differ between protocols. The primary benchmark is the group split.
 
-License notice for Loghub data: datasets are freely available for research or academic work provided users/distributors refer to https://github.com/logpai/loghub and cite the Loghub paper where applicable. Include the notice with copies of the data. See also the archive license at https://zenodo.org/records/8196385.
+## Files and handoff
+
+- `step2_step5_unsw.ipynb`, `step2_step5_hdfs.ipynb`: executed notebooks.
+- `*_report_section.md`: report sections for Step 2 and Step 5.
+- `TEAM_HANDOFF.md`: model-ready data interface and instructions.
+- `results/`: data profiling, class counts, cleaning, split counts, overlap checks, metrics, plots and group test predictions.
+- `artifacts/`: reproducible split manifests; binary matrices, indices and fitted model artifacts are distributed in the private ZIP rather than publishing the raw datasets.
+- `screenshots/`: genuine Windows screenshots of the executed notebooks open in VS Code (included in the private ZIP).
+
+HDFS system-anomaly labels are not verified cyberattack labels. Loghub datasets are available for academic work with attribution to https://github.com/logpai/loghub and the Loghub paper; see the source archive for license. UNSW-NB15 is used for academic research, with credit to N. Moustafa and J. Slay and the original dataset. Raw source files are not included.
